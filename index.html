@@ -12,7 +12,7 @@
   <title>Business Blog Card | devChallenges.io</title>
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Lato&family=Poppins&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500&display=swap');
 
     .lato-regular {
       font-family: "Lato", sans-serif;
@@ -20,9 +20,15 @@
       font-style: normal;
     }
 
-    .poppins-regular {
+    .lato-bold {
+      font-family: "Lato", sans-serif;
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    .poppins-medium {
       font-family: "Poppins", sans-serif;
-      font-weight: 400;
+      font-weight: 500;
       font-style: normal;
     }
 
@@ -32,8 +38,81 @@
       box-sizing: border-box;
     }
 
-    body {
-      height: 100vh;
+    main {
+      max-width: 1280px;
+      min-height: 100vh; /* if its height:100vh; then it overlaps with footer cause its out of main container. When min-height is applied footer will be always out of its scope */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      max-width: 420px;
+      border-radius: 13px;
+    }
+
+    .img-section {
+      max-width: 420px;
+      max-height: 280px;
+      position: relative;
+    }
+
+    .main-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 13px;
+    }
+
+    .overlay-img {
+      width: 100%;
+      height: 30%;
+      position: absolute;
+      bottom: -4%;
+      left: 0%;
+    }
+
+    .card-details {
+      padding: 20px 32px;
+    }
+
+    .title {
+      color: #111729;
+    }
+
+    .body {
+      color: #4A5567;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+
+    hr {
+      border: 1px solid #F2F5F9;
+      width: 420px;
+      position: relative;
+      left: -32px;
+    }
+
+    .business-author {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .name {
+      color: #111729;
+    }
+
+    .business-author img {
+      width: 40px;
+      border: 4px solid #F2F5F9;
+      border-radius: 50%;
+    }
+
+    .designation {
+      color: #4A5567;
+      font-size: .9rem;
     }
 
     .author-info {
@@ -51,13 +130,31 @@
 </head>
 
 <body>
-  <main>
 
+  <main>
+    <div class="card">
+      <div class="img-section">
+        <img class="main-img" src="resources/hero-image-1.jpg" alt="">
+        <img class="overlay-img" src="resources/white-overlay.svg" alt="">
+      </div>
+      <div class="card-details">
+        <h2 class="title poppins-medium">Perfect solution for small business</h2>
+        <p class="body lato-regular">Small businesses need to generate leads to grow. You can use tools like Ringy.</p>
+        <hr>
+        <div class="business-author">
+          <i><img src="resources/avatar-image-business-card-sm.png" alt=""></i>
+          <div>
+            <p class="name lato-bold">Amy Burgess</p>
+            <p class="designation lato-regular">Customer Manger, Solution Oy</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer>
     <div class="author-info">
-      Coded by <a href="#">Your Name Here</a> | Challenge by
+      Coded by <a href="#">Mohammad Ali</a> | Challenge by
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
     </div>
   </footer>
