@@ -8,7 +8,7 @@
 
 <div align="center">
   <h3>
-    <a href="{https://your-demo-link.your-domain}">
+    <a href="https://saif001ali.github.io/Business-blog-card/">
       Demo
     </a>
     <span> | </span>
